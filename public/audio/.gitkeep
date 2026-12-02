@@ -1,0 +1,5 @@
+# Default ambient track: wedding-ambiance.wav
+# Replace with your own royalty-free file if desired, then update
+# music.src in src/config/wedding.ts
+#
+# The music player starts only after the guest opens the invitation.
