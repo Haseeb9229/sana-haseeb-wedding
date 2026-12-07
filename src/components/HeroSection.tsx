@@ -38,7 +38,7 @@ export function HeroSection() {
           <OrnamentDivider className="my-8 sm:my-10" />
 
           <motion.h1
-            className="font-serif text-[clamp(2.6rem,9vw,5.5rem)] font-medium leading-[1.05] tracking-[0.04em] text-emerald"
+            className="mx-auto max-w-3xl text-balance font-serif text-[clamp(1.55rem,5.4vw,3.25rem)] font-medium leading-[1.2] tracking-[0.04em] text-emerald"
             {...fadeUp(0.18, reduced)}
           >
             {bride.fullName.toUpperCase()}
@@ -53,7 +53,7 @@ export function HeroSection() {
           </motion.p>
 
           <motion.h1
-            className="font-serif text-[clamp(2.35rem,8vw,5rem)] font-medium leading-[1.08] tracking-[0.035em] text-emerald"
+            className="mx-auto max-w-3xl text-balance font-serif text-[clamp(1.55rem,5.4vw,3.25rem)] font-medium leading-[1.2] tracking-[0.035em] text-emerald"
             {...fadeUp(0.4, reduced)}
           >
             {groom.fullName.toUpperCase()}
